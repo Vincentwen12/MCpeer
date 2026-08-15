@@ -1,0 +1,20 @@
+# MCPeer 公共节点一键部署（信令 + 中继）
+# 用法：cd docker && docker compose up -d --build
+services:
+  signaling:
+    build:
+      context: ..
+      dockerfile: docker/signaling.Dockerfile
+    restart: unless-stopped
+    ports:
+      - "9600:9600/tcp"   # WebSocket 信令
+      - "9600:9600/udp"   # UDP 回声（公网地址探测）
+      - "9601:9601/tcp"   # TCP 探测（公网地址探测）
+
+  relay:
+    build:
+      context: ..
+      dockerfile: docker/relay.Dockerfile
+    restart: unless-stopped
+    ports:
+      - "12001:12001/tcp" # 中继转发

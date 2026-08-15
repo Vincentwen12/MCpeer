@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpeer"
+version = "1.0.0"
+description = "MCPeer —— 我的世界 Java 版跨省联机工具（P2P 打洞 + 中继降级，免登录）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "MCPeer" }]
+keywords = ["minecraft", "p2p", "lan", "联机", "打洞"]
+
+[tool.setuptools]
+packages = ["mcpeer", "mcpeer.signaling", "mcpeer.net", "mcpeer.relay",
+            "mcpeer.servermgr", "mcpeer.servers", "mcpeer.ui"]

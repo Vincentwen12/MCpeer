@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 构建产物
+build/
+dist/
+*.spec
+
+# 运行时数据
+*.log
+MCPeer-data/
+servers-data/
+
+# 测试临时目录
+test_tmp/
+test_tmp*/
+.test-tmp/
+.tmp*/
+
+# IDE
+.idea/
+.vscode/
